@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAGNA Escola de Profissões - Certificado de Máquinas Pesadas</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f8fafc;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+        }
+        .certificate-card {
+            box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .certificate-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px -5px rgba(0, 0, 0, 0.2);
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <!-- Hero Section -->
+    <div class="gradient-bg text-white py-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto text-center" data-aos="fade-up">
+            <div class="flex justify-center mb-6">
+                <img src="http://static.photos/education/200x200/42" alt="Logo MAGNA" class="h-24 w-24 rounded-full border-4 border-white shadow-lg">
+            </div>
+            <h1 class="text-4xl md:text-5xl font-bold mb-6">MAGNA Escola de Profissões</h1>
+            <p class="text-xl md:text-2xl mb-8">Verificação de Certificados de Máquinas Pesadas</p>
+            <div class="max-w-md mx-auto bg-white rounded-lg p-4 shadow-lg">
+                <div class="text-center mb-4">
+                    <i data-feather="camera" class="w-12 h-12 text-blue-600 mx-auto"></i>
+                    <p class="text-gray-700 mt-2">Escaneie o QR Code do certificado</p>
+                </div>
+                <div class="bg-gray-100 p-4 rounded-lg flex justify-center">
+                    <div class="bg-white p-4 rounded">
+                        <!-- QR Code Placeholder -->
+                        <div class="w-32 h-32 bg-gray-200 flex items-center justify-center">
+                            <i data-feather="maximize" class="w-12 h-12 text-gray-400"></i>
+                        </div>
+                    </div>
+                </div>
+                <p class="text-gray-600 text-sm mt-4">Ou insira o código do certificado abaixo</p>
+                <div class="mt-4 flex">
+                    <input type="text" placeholder="Código do certificado" class="flex-1 px-4 py-2 rounded-l-lg border focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    <button class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-r-lg transition duration-300">
+                        <i data-feather="search" class="w-5 h-5 inline"></i> Verificar
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Certificate Example Section -->
+    <div class="py-16 px-4 sm:px-6 lg:px-8 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Certificado Válido</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Veja como é um certificado válido emitido pela MAGNA</p>
+            </div>
+            
+            <div class="certificate-card max-w-4xl mx-auto bg-white rounded-xl overflow-hidden border border-gray-200" data-aos="fade-up" data-aos-delay="100">
+                <div class="p-6 sm:p-8">
+                    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-6">
+                        <div>
+                            <h3 class="text-2xl font-bold text-gray-900">Certificado de Operador de Máquinas Pesadas</h3>
+                            <p class="text-blue-600 font-medium">MAGNA Escola de Profissões</p>
+                        </div>
+                        <div class="mt-4 sm:mt-0">
+                            <div class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium">
+                                Válido
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                        <div>
+                            <h4 class="text-sm font-medium text-gray-500">Nome do Aluno</h4>
+                            <p class="text-lg font-medium">João da Silva</p>
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-medium text-gray-500">CPF</h4>
+                            <p class="text-lg font-medium">123.456.789-00</p>
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-medium text-gray-500">Data de Emissão</h4>
+                            <p class="text-lg font-medium">15/03/2023</p>
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-medium text-gray-500">Código do Certificado</h4>
+                            <p class="text-lg font-medium">MAGNA-2023-OP-01234</p>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <h4 class="text-sm font-medium text-gray-500">Cursos Concluídos</h4>
+                        <ul class="mt-2 space-y-2">
+                            <li class="flex items-center">
+                                <i data-feather="check" class="w-4 h-4 text-green-500 mr-2"></i>
+                                <span>Operador de Escavadeira Hidráulica - 120 horas</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i data-feather="check" class="w-4 h-4 text-green-500 mr-2"></i>
+                                <span>Operador de Retroescavadeira - 80 horas</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i data-feather="check" class="w-4 h-4 text-green-500 mr-2"></i>
+                                <span>Segurança no Trabalho com Máquinas Pesadas - 40 horas</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="border-t border-gray-200 pt-6">
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <h4 class="text-sm font-medium text-gray-500">Assinatura Digital</h4>
+                                <p class="text-sm text-gray-600">Verificada em 15/03/2023</p>
+                            </div>
+                            <div class="flex items-center">
+                                <img src="http://static.photos/education/100x100/42" alt="Assinatura" class="h-12 w-12 rounded-full border border-gray-200">
+                                <div class="ml-3">
+                                    <p class="text-sm font-medium">Diretor MAGNA</p>
+                                    <p class="text-xs text-gray-500">Carlos Magno</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <div class="py-16 px-4 sm:px-6 lg:px-8 bg-gray-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Sobre a MAGNA</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Formando profissionais qualificados há mais de 15 anos</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow-md" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-blue-600 mb-4">
+                        <i data-feather="award" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Certificação Reconhecida</h3>
+                    <p class="text-gray-600">Nossos certificados são válidos em todo território nacional e reconhecidos pelos principais órgãos reguladores.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-md" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-blue-600 mb-4">
+                        <i data-feather="users" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Instrutores Qualificados</h3>
+                    <p class="text-gray-600">Professores com vasta experiência prática no mercado de trabalho e formação pedagógica.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-md" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-blue-600 mb-4">
+                        <i data-feather="tool" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Estrutura Completa</h3>
+                    <p class="text-gray-600">Máquinas modernas e equipamentos de segurança para treinamentos práticos com excelência.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <div class="py-16 px-4 sm:px-6 lg:px-8 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Entre em Contato</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Dúvidas sobre certificados ou cursos? Fale conosco</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div data-aos="fade-right">
+                    <form class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700">Nome</label>
+                            <input type="text" id="name" class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700">Email</label>
+                            <input type="email" id="email" class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700">Mensagem</label>
+                            <textarea id="message" rows="4" class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500"></textarea>
+                        </div>
+                        <div>
+                            <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-md shadow-sm transition duration-300">
+                                Enviar Mensagem
+                            </button>
+                        </div>
+                    </form>
+                </div>
+                
+                <div data-aos="fade-left">
+                    <div class="bg-gray-50 p-6 rounded-xl h-full">
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0 text-blue-600">
+                                    <i data-feather="map-pin" class="w-6 h-6"></i>
+                                </div>
+                                <div class="ml-3">
+                                    <h3 class="text-lg font-medium text-gray-900">Endereço</h3>
+                                    <p class="mt-1 text-gray-600">Rua das Máquinas, 123<br>Bairro Industrial<br>Cidade - Estado</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0 text-blue-600">
+                                    <i data-feather="phone" class="w-6 h-6"></i>
+                                </div>
+                                <div class="ml-3">
+                                    <h3 class="text-lg font-medium text-gray-900">Telefone</h3>
+                                    <p class="mt-1 text-gray-600">(00) 1234-5678<br>(00) 98765-4321</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0 text-blue-600">
+                                    <i data-feather="mail" class="w-6 h-6"></i>
+                                </div>
+                                <div class="ml-3">
+                                    <h3 class="text-lg font-medium text-gray-900">Email</h3>
+                                    <p class="mt-1 text-gray-600">contato@magnaprofissoes.com.br<br>certificados@magnaprofissoes.com.br</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0 text-blue-600">
+                                    <i data-feather="clock" class="w-6 h-6"></i>
+                                </div>
+                                <div class="ml-3">
+                                    <h3 class="text-lg font-medium text-gray-900">Horário de Atendimento</h3>
+                                    <p class="mt-1 text-gray-600">Segunda a Sexta: 8h às 18h<br>Sábado: 8h às 12h</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">MAGNA Escola de Profissões</h3>
+                    <p class="text-gray-400">Formando os melhores profissionais do mercado há mais de 15 anos.</p>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Cursos</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Operador de Máquinas</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Segurança no Trabalho</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Cursos Técnicos</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Capacitação Profissional</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Links Úteis</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Verificar Certificado</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Trabalhe Conosco</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Política de Privacidade</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Termos de Uso</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Redes Sociais</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i data-feather="facebook" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i data-feather="instagram" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i data-feather="linkedin" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i data-feather="youtube" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                    <div class="mt-6">
+                        <h4 class="text-sm font-medium mb-2">Baixe nosso App</h4>
+                        <div class="flex space-x-2">
+                            <a href="#" class="bg-gray-800 hover:bg-gray-700 px-3 py-2 rounded flex items-center">
+                                <i data-feather="smartphone" class="w-4 h-4 mr-2"></i>
+                                <span class="text-xs">Google Play</span>
+                            </a>
+                            <a href="#" class="bg-gray-800 hover:bg-gray-700 px-3 py-2 rounded flex items-center">
+                                <i data-feather="smartphone" class="w-4 h-4 mr-2"></i>
+                                <span class="text-xs">App Store</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 MAGNA Escola de Profissões. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+    </script>
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>
